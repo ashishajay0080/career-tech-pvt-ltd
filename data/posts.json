@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "How to Break Into Cybersecurity (CEH Focus)",
+    "excerpt": "A practical roadmap for students who want to become ethical hackers.",
+    "tags": ["cybersecurity", "CEH", "roadmap"],
+    "date": "2025-10-20"
+  },
+  {
+    "id": 2,
+    "title": "Top Internship Portals and How to Stand Out",
+    "excerpt": "Tips to land internships with a compelling profile and projects.",
+    "tags": ["internships", "careers"],
+    "date": "2025-10-18"
+  },
+  {
+    "id": 3,
+    "title": "Startup Mentorship 101: From Idea to MVP",
+    "excerpt": "How to validate your idea and build a lean MVP.",
+    "tags": ["startups", "mentorship"],
+    "date": "2025-10-15"
+  },
+  {
+    "id": 4,
+    "title": "In-Demand Tech Skills for 2026 Graduates",
+    "excerpt": "Skills employers seek and how to learn them.",
+    "tags": ["skills", "training"],
+    "date": "2025-10-12"
+  },
+  {
+    "id": 5,
+    "title": "How We Trained 1,000+ Students Remotely",
+    "excerpt": "Our playbook for impactful online training cohorts.",
+    "tags": ["training", "education"],
+    "date": "2025-10-10"
+  },
+  {
+    "id": 6,
+    "title": "Build a Job-Ready Portfolio in 30 Days",
+    "excerpt": "A focused plan to create projects that employers love.",
+    "tags": ["careers", "portfolio"],
+    "date": "2025-10-08"
+  }
+]
